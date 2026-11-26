@@ -1,6 +1,6 @@
-# خارطة طريق .NET بالعربي
+# خارطة طريق ‎.NET بالعربي
 
-مسار مرتب خطوة بخطوة لتتعلم تطوير الـBackend بـ C# و ASP.NET Core، من الصفر لحد ما تبقى جاهز للشغل.
+مسار مرتب خطوة بخطوة لتتعلم تطوير الـBackend بـ C#‎ و ASP.NET Core، من الصفر لحد ما تبقى جاهز للشغل.
 
 كل رابط في المسار اتفتح واتأكد إنه شغال. المصادر الأساسية من توثيق Microsoft الرسمي لأنه الأحدث والأدق، ومعاه قنوات عربية معروفة تشرح نفس المواضيع بالعربي.
 
@@ -13,7 +13,7 @@
 3. اعمل مشروع المرحلة وارفعه على GitHub.
 4. انتقل لما تقدر تشرح المرحلة لحد تاني بدون ما تفتح المصدر.
 
-نسخة .NET: استخدم آخر إصدار LTS أو أحدث. أغلب المفاهيم ثابتة بين الإصدارات.
+نسخة ‎.NET: استخدم آخر إصدار LTS أو أحدث. أغلب المفاهيم ثابتة بين الإصدارات.
 
 ---
 
@@ -21,16 +21,16 @@
 
 - Git و GitHub: [Pro Git (الكتاب الرسمي)](https://git-scm.com/book/en/v2)
 - محرر الكود: Visual Studio أو VS Code أو Rider
-- نزّل .NET SDK من [dotnet.microsoft.com/download](https://dotnet.microsoft.com/download) وجرب `dotnet --version`
+- نزّل ‎.NET SDK من [dotnet.microsoft.com/download](https://dotnet.microsoft.com/download) وجرب `dotnet --version`
 
 **مشروع:** اعمل repo على GitHub وارفع عليه أول تطبيق Console بـ `dotnet new console`.
 
-## المرحلة 1: أساسيات C#
+## المرحلة 1: أساسيات C#‎
 
-- بالعربي: [Get started with C# (Microsoft Learn بالعربي)](https://learn.microsoft.com/ar-sa/training/paths/get-started-c-sharp-part-1/)
-- بالعربي: [كورس C# التأسيسي مع شهادة Microsoft على freeCodeCamp](https://www.freecodecamp.org/arabic/learn/foundational-c-sharp-with-microsoft)
-- رسمي: [A tour of C#](https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/)
-- رسمي: [توثيق لغة C#](https://learn.microsoft.com/en-us/dotnet/csharp/)
+- بالعربي: [Get started with C#‎ (Microsoft Learn بالعربي)](https://learn.microsoft.com/ar-sa/training/paths/get-started-c-sharp-part-1/)
+- بالعربي: [كورس C#‎ التأسيسي مع شهادة Microsoft على freeCodeCamp](https://www.freecodecamp.org/arabic/learn/foundational-c-sharp-with-microsoft)
+- رسمي: [A tour of C#‎](https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/)
+- رسمي: [توثيق لغة C#‎](https://learn.microsoft.com/en-us/dotnet/csharp/)
 
 تتعلم: المتغيرات والأنواع، الشروط والحلقات، الدوال، المصفوفات والـcollections، التعامل مع الأخطاء (exceptions).
 
@@ -38,14 +38,14 @@
 
 ## المرحلة 2: OOP والتصميم
 
-- رسمي: [Object-oriented programming في C#](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/oop)
+- رسمي: [Object-oriented programming في C#‎](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/oop)
 - رسمي: [Framework Design Guidelines](https://learn.microsoft.com/en-us/dotnet/standard/design-guidelines/)
 
 تتعلم: Classes و Interfaces، Inheritance و Polymorphism، Encapsulation، مبادئ SOLID، Dependency Injection كفكرة.
 
 **مشروع:** نظام حجز بسيط (مكتبة، عيادة، أو ملعب) بكلاسات واضحة وبدون أي واجهة.
 
-## المرحلة 3: C# المتقدم
+## المرحلة 3: C#‎ المتقدم
 
 - رسمي: [LINQ](https://learn.microsoft.com/en-us/dotnet/standard/linq/)
 - رسمي: [Asynchronous programming (async/await)](https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/)
@@ -90,7 +90,7 @@
 
 ## المرحلة 7: الاختبارات
 
-- رسمي: [Testing في .NET](https://learn.microsoft.com/en-us/dotnet/core/testing/)
+- رسمي: [Testing في ‎.NET](https://learn.microsoft.com/en-us/dotnet/core/testing/)
 - رسمي: [Integration tests في ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/test/integration-tests)
 - أداة: [xUnit](https://xunit.net/)
 
@@ -103,9 +103,9 @@
 - رسمي: [Logging](https://learn.microsoft.com/en-us/dotnet/core/extensions/logging)
 - رسمي: [Observability مع OpenTelemetry](https://learn.microsoft.com/en-us/dotnet/core/diagnostics/observability-with-otel)
 - رسمي: [Caching](https://learn.microsoft.com/en-us/aspnet/core/performance/caching/overview)
-- رسمي: [Docker لـ.NET](https://learn.microsoft.com/en-us/dotnet/core/docker/introduction)
-- رسمي: [CI على GitHub Actions لمشاريع .NET](https://docs.github.com/en/actions/use-cases-and-examples/building-and-testing/building-and-testing-net)
-- رسمي: [نشر تطبيق .NET على Azure App Service](https://learn.microsoft.com/en-us/azure/app-service/quickstart-dotnetcore)
+- رسمي: [Docker لـ‎.NET](https://learn.microsoft.com/en-us/dotnet/core/docker/introduction)
+- رسمي: [CI على GitHub Actions لمشاريع ‎.NET](https://docs.github.com/en/actions/use-cases-and-examples/building-and-testing/building-and-testing-net)
+- رسمي: [نشر تطبيق ‎.NET على Azure App Service](https://learn.microsoft.com/en-us/azure/app-service/quickstart-dotnetcore)
 
 تتعلم: Structured logging، Health checks، Caching، Docker، CI/CD، النشر على السحابة.
 
@@ -116,19 +116,19 @@
 | المسار | المصدر |
 | --- | --- |
 | Real-time | [SignalR](https://learn.microsoft.com/en-us/aspnet/core/signalr/introduction) |
-| واجهات بـC# | [Blazor](https://learn.microsoft.com/en-us/aspnet/core/blazor/) |
-| تطبيقات موبايل وديسكتوب | [.NET MAUI](https://learn.microsoft.com/en-us/dotnet/maui/) |
+| واجهات بـC#‎ | [Blazor](https://learn.microsoft.com/en-us/aspnet/core/blazor/) |
+| تطبيقات موبايل وديسكتوب | [‎.NET MAUI](https://learn.microsoft.com/en-us/dotnet/maui/) |
 | MVC و Razor | [Tutorial: Get started with MVC](https://learn.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app/start-mvc) |
-| Microservices | [.NET Microservices: Architecture for Containerized .NET Applications](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/) |
+| Microservices | [‎.NET Microservices: Architecture for Containerized ‎.NET Applications](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/) |
 | مشروع مرجعي كبير | [dotnet/eShop](https://github.com/dotnet/eShop) |
 
 ---
 
 ## مصادر عربية تانية
 
-- [Microsoft Learn بالعربي: توثيق .NET](https://learn.microsoft.com/ar-sa/dotnet/)
+- [Microsoft Learn بالعربي: توثيق ‎.NET](https://learn.microsoft.com/ar-sa/dotnet/)
 - قناة [Hassouna Academy](https://www.youtube.com/user/HassounaAcademy)
-- [MoARABY/.NET-Roadmap](https://github.com/MoARABY/.NET-Roadmap): قايمة كورسات عربية مرتبة بمراحل
+- [MoARABY/‎.NET-Roadmap](https://github.com/MoARABY/.NET-Roadmap): قايمة كورسات عربية مرتبة بمراحل
 
 ## خرائط بالإنجليزي للمقارنة
 
@@ -136,8 +136,8 @@
 
 ## مشاريع مفتوحة المصدر عربية ومرتبطة
 
-- [EgyptianId](https://github.com/AhmedMohamedGaber/egyptian-id-dotnet): مكتبة .NET للتحقق من الرقم القومي المصري
-- [dotnet-skills](https://github.com/AhmedMohamedGaber/dotnet-skills): ملفات skills لمساعدات الكود بالذكاء الاصطناعي في مشاريع .NET
+- [EgyptianId](https://github.com/AhmedMohamedGaber/egyptian-id-dotnet): مكتبة ‎.NET للتحقق من الرقم القومي المصري
+- [dotnet-skills](https://github.com/AhmedMohamedGaber/dotnet-skills): ملفات skills لمساعدات الكود بالذكاء الاصطناعي في مشاريع ‎.NET
 
 ## ساهم معانا
 
